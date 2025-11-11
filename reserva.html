@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva tu habitación</title>
+</head>
+<body>
+    <h1>Haga su reserva</h1>
+    <form action="procesareserva.php" method="get">
+        <fieldset>
+            <legend>Datos Personales</legend>
+            <p>
+            <label for="Nombre">Nombre</label>
+            <input type="text" maxlength="100" id="Nombre" name="Nombre" autofocus>
+            </p>
+            <p>
+            <label for="apellidos">Apellidos</label>
+            <input type="text" maxlength="100" id="apellidos" name="apellidos">
+            </p>
+            <p>
+                <label for="dni">DNI</label>
+                <input type="text" maxlength="10" id="dni" name="dni" required placeholder="DNI con letra">
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Datos de su estancia</legend>
+            <p>
+                <label for="ind">Individual</label>
+                <input type="radio" value="I" id="ind" name="habitacion">
+                <label for="dob">Doble</label>
+                <input type="radio" value="D" id="dob" name="habitacion">
+                <label for="tri">Triple</label>
+                <input type="radio" value="T" id="tri" name="habitacion">
+            </p>
+            <p>
+                <label for="personas">Número de personas</label>
+                <select name="personas" id="personas">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                </select>
+            </p>
+            <p>
+                <label for="mascota">Llevo mascota</label>
+                <input type="checkbox" name="mascota" id="mascota">
+            </p>
+            <p>
+                Fecha de llegada <input type="date" name="llegada">
+                Hora de llegada <input type="time" name="llegada">
+            </p>
+        </fieldset>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="reiniciar formulario">
+    </form>
+    <p><a href="index.html">volver</a></p>
+</body>
+</html>
